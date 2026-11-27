@@ -7,4 +7,4 @@ This is the schematic for the version 3.0 standalone PanelDue controller board. 
 * Pin 4: +3.3V
 * Pin 5: Ground (rotary encoder common pin)
 
-The PanelDue 7i uses the same X4 pinout as the 7i, but the connector is vertical and pin 1 is at the bottom of the connector, so the pin closed to the X4 legend is pin 5.
+The PanelDue 7i uses the same X4 pinout as the 5i, but the connector is vertical and pin 1 is at the bottom of the connector, so the pin closed to the X4 legend is pin 5.
